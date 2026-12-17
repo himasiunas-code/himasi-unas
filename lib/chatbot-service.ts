@@ -35,7 +35,7 @@ ${HIMASI_ORGANIZATION_CONTEXT}`;
     if (geminiApiKey && geminiApiKey !== 'your_gemini_api_key_here') {
       try {
         const genAI = new GoogleGenerativeAI(geminiApiKey);
-        const modelName = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+        const modelName = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
         this.gemini = genAI.getGenerativeModel({ model: modelName });
       } catch (error) {
         console.error('❌ Failed to initialize Google Gemini:', error);
